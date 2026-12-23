@@ -12,8 +12,8 @@ import {
   seededFace,
 } from "../dist/core/index.js";
 
-test("92 shapes, each with complete geometry", () => {
-  assert.equal(SHAPE_NAMES.length, 92);
+test("100 shapes, each with complete geometry", () => {
+  assert.equal(SHAPE_NAMES.length, 100);
   for (const name of SHAPE_NAMES) {
     const s = SHAPES[name];
     assert.match(s.markup, /currentColor/, name);
